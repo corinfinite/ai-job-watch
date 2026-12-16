@@ -997,7 +997,7 @@
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
     "first_seen": "2026-04-10",
     "last_seen": "2026-12-16",
-    "description_hash": "132cbc054992"
+    "description_hash": "a121df26bd52"
   },
   {
     "id": "5183053008",
@@ -1007,7 +1007,7 @@
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
     "first_seen": "2026-04-24",
     "last_seen": "2026-12-16",
-    "description_hash": "5152e03d0eaa"
+    "description_hash": "206525662d67"
   },
   {
     "id": "5192805008",
@@ -1028,26 +1028,6 @@
     "first_seen": "2026-04-22",
     "last_seen": "2026-12-16",
     "description_hash": "3a8298d8c73d"
-  },
-  {
-    "id": "5196014008",
-    "title": "Enterprise Account Executive, Federal Civilian Sales - Transport & Land",
-    "team": "Sales",
-    "location": "Washington, DC",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5196014008",
-    "first_seen": "2026-04-22",
-    "last_seen": "2026-12-16",
-    "description_hash": "724d57aa8f68"
-  },
-  {
-    "id": "5196023008",
-    "title": "Enterprise Account Executive, Federal Civilian Sales - Commerce & Interior",
-    "team": "Sales",
-    "location": "Washington, DC",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5196023008",
-    "first_seen": "2026-04-22",
-    "last_seen": "2026-12-16",
-    "description_hash": "e31eaed2b5b7"
   },
   {
     "id": "5198074008",
@@ -1840,16 +1820,6 @@
     "description_hash": "95a6b736cdcd"
   },
   {
-    "id": "5371065008",
-    "title": "Engineering Manager, Search",
-    "team": "AI Research & Engineering",
-    "location": "San Francisco, CA | New York City, NY",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5371065008",
-    "first_seen": "2026-08-04",
-    "last_seen": "2026-12-16",
-    "description_hash": "0d3f01c8325d"
-  },
-  {
     "id": "5378092008",
     "title": "Hardware Lab Manager",
     "team": "Technical Program Management",
@@ -2228,16 +2198,6 @@
     "first_seen": "2026-08-18",
     "last_seen": "2026-12-16",
     "description_hash": "5bf09bea33f0"
-  },
-  {
-    "id": "5391102008",
-    "title": "Customer Success Manager",
-    "team": "Sales",
-    "location": "London, UK",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008",
-    "first_seen": "2026-10-09",
-    "last_seen": "2026-12-16",
-    "description_hash": "1a21e4d75f29"
   },
   {
     "id": "5391112008",
@@ -3450,16 +3410,6 @@
     "description_hash": "9d3fcae28870"
   },
   {
-    "id": "5437933008",
-    "title": "Finance & Strategy, Deal Strategy",
-    "team": "Finance",
-    "location": "Dublin, IE",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
-    "first_seen": "2026-11-21",
-    "last_seen": "2026-12-16",
-    "description_hash": "ba7d5a15b90e"
-  },
-  {
     "id": "5438030008",
     "title": "Research Engineer / Performance Engineer, RL Distributed Systems",
     "team": "AI Research & Engineering",
@@ -4400,16 +4350,6 @@
     "description_hash": "ad79f1271f4f"
   },
   {
-    "id": "5461663008",
-    "title": "Enterprise Account Executive, Federal Civilian Sales - Federal Financials",
-    "team": "Sales",
-    "location": "Washington, DC",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461663008",
-    "first_seen": "2026-10-23",
-    "last_seen": "2026-12-16",
-    "description_hash": "65e6d91dc24d"
-  },
-  {
     "id": "5461863008",
     "title": "Research Scientist, Life Sciences (Computational Chemistry)",
     "team": "AI Research & Engineering",
@@ -4780,26 +4720,6 @@
     "description_hash": "ea14d9bffcf0"
   },
   {
-    "id": "5471100008",
-    "title": "Business Recruiter, London",
-    "team": "People",
-    "location": "London, UK",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471100008",
-    "first_seen": "2026-11-05",
-    "last_seen": "2026-12-16",
-    "description_hash": "478354b76df0"
-  },
-  {
-    "id": "5471118008",
-    "title": "Business Recruiter",
-    "team": "People",
-    "location": "Dublin, IE",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471118008",
-    "first_seen": "2026-11-05",
-    "last_seen": "2026-12-16",
-    "description_hash": "c8f543a5a414"
-  },
-  {
     "id": "5471361008",
     "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
     "team": "Applied AI",
@@ -4908,16 +4828,6 @@
     "first_seen": "2026-11-07",
     "last_seen": "2026-12-16",
     "description_hash": "478a01f96b4f"
-  },
-  {
-    "id": "5473999008",
-    "title": "Partner Marketing Manager, Cloud Partners EMEA",
-    "team": "Marketing & Brand",
-    "location": "London, UK",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473999008",
-    "first_seen": "2026-11-17",
-    "last_seen": "2026-12-16",
-    "description_hash": "d3b8873da831"
   },
   {
     "id": "5474013008",
@@ -6438,6 +6348,16 @@
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-16",
     "description_hash": "55bb319652a7"
+  },
+  {
+    "id": "5503592008",
+    "title": "Business Value Advisor",
+    "team": "Sales",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503592008",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "description_hash": "62298f6289a7"
   },
   {
     "id": "5503602008",
